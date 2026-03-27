@@ -7,13 +7,13 @@ import { initializeApp } from "firebase/app";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyDdL-nlQoIio5OnLzVo_fOZHU88H3wov-w",
-  authDomain: "fika-fiti-taxi-services.firebaseapp.com",
-  projectId: "fika-fiti-taxi-services",
-  storageBucket: "fika-fiti-taxi-services.firebasestorage.app",
-  messagingSenderId: "785854020943",
-  appId: "1:785854020943:web:0f8ed799414c1f4cddd93a",
-  measurementId: "G-1X2GHSNG8V",
+  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.EXPO_PUBLIC_AUTH_DOMAIN,
+  projectId: process.env.EXPO_PUBLIC_PROJECT_ID,
+  storageBucket: process.env.EXPO_PUBLIC_STORAGE_BUCKET,
+  messagingSenderId: process.env.EXPO_PUBLIC_MESSAGING_SENDER_ID,
+  appId: process.env.EXPO_PUBLIC_APP_ID,
+  measurementId: process.env.EXPO_PUBLIC_MEASUREMENT_ID,
 };
 
 // Initialize Firebase
