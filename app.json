@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "fika-fiti-app",
+    "name": "Fika Fiti App",
     "slug": "fika-fiti-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/taxi.png",
     "scheme": "fikafitiapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
